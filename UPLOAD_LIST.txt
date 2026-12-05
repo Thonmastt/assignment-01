@@ -1,0 +1,24 @@
+Upload these paths to the repository root, preserving folders.
+Do not upload the outer folder or a ZIP archive.
+
+.gitignore
+DATA_ACCESS.md
+README.md
+RUNNING.md
+fetch_data.py
+images/chart_1.png
+images/chart_2.png
+notebooks/module01/CISC7204_Assgn01_Module_01_-_Lab01.ipynb
+notebooks/module01/CISC7204_Assgn01_Module_01_-_Lab02.ipynb
+notebooks/module02/CISC7204_Assgn01_Module_02_-_Lab01.ipynb
+notebooks/module02/CISC7204_Assgn01_Module_02_-_Lab02.ipynb
+notebooks/module03/CISC7204_Assgn01_Module_03_-_Lab01.ipynb
+notebooks/module03/CISC7204_Assgn01_Module_03_-_Lab02.ipynb
+notebooks/module04/CISC7204_Assgn01_Module_04_-_Lab01.ipynb
+notebooks/module04/CISC7204_Assgn01_Module_04_-_Lab02.ipynb
+notebooks/module05/CISC7204_Assgn01_Module_05_-_Lab01.ipynb
+notebooks/module05/CISC7204_Assgn01_Module_05_-_Lab02.ipynb
+notebooks/module06/final project/CISC7204_Assgn01_Module_06_-_FinalProj.ipynb
+notebooks/module06/practice project/CISC7204_Assgn01_Module_06_-_PracticeProj.ipynb
+requirements.txt
+UPLOAD_LIST.txt
